@@ -18,6 +18,10 @@
 # author paper, listed under "Papers I led", and its authors are shown
 # joined by "&" (for example "Larson, R. L. & Davis, K., et al.").
 
+"2026ApJ..1012..226P":
+  title: "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity"
+  topics: []
+
 "2026arXiv261037564T":
   title: "Little Red Dots with Broad H$\u03b2$ Lines Reveal the Black Hole Mass Function at 7&lt;z&lt;9.5"
   topics: [lrd]
@@ -47,10 +51,6 @@
   title: "Little Red Dots on FIRE: Exploring the formation and observational signatures of ultra-compact early galaxies"
   topics: [other]
 
-"2026arXiv260606575G":
-  title: "The quasi-star model for Little Red Dots: potential and challenges"
-  topics: [lrd]
-
 "2026arXiv260600258D":
   title: "OCEANS of Absorption: High-resolution NIRSpec Spectroscopy Reveals Diverse Balmer-line Absorption in Little Red Dots"
   topics: [lrd, survey]
@@ -78,10 +78,6 @@
 "2026arXiv260223310D":
   title: "Extreme Emission Line Galaxies in CEERS Are Powered by Star Formation, not AGN"
   topics: [eelg, lrd]
-
-"2026arXiv260220247P":
-  title: "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity"
-  topics: [lrd]
 
 "2025arXiv251212509H":
   title: "THRILS -- The High-(Redshift+Ionization) Line Search: Program Description &amp; Redshift Catalog"
@@ -169,6 +165,14 @@
 
 # Not in the latest ADS results. Kept in case it comes
 # back; delete by hand if it is gone for good.
+
+"2026arXiv260606575G":
+  title: "The quasi-star model for Little Red Dots: potential and challenges"
+  topics: [lrd]
+
+"2026arXiv260220247P":
+  title: "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity"
+  topics: [lrd]
 
 "2019JDSO...15..525K":
   title: "Astrometric Measurements and Historical Data Summary of WDS 05599-3703 (B 1044AD)"
