@@ -22,6 +22,14 @@
   title: "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity"
   topics: []
 
+"2026arXiv261107027C":
+  title: "Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation"
+  topics: []
+
+"2026arXiv261107006P":
+  title: "Black Hole Seeds and Little Red Dots: Connecting Formation and Growth with a JWST Multi-Cycle Treasury Program"
+  topics: []
+
 "2026arXiv261037564T":
   title: "Little Red Dots with Broad H$\u03b2$ Lines Reveal the Black Hole Mass Function at 7&lt;z&lt;9.5"
   topics: [lrd]
@@ -30,6 +38,10 @@
   title: "SPAM: Survey Overview and JWST/NIRCam Multi-Band Photometry Catalog"
   topics: [survey, lrd, eelg]
   co_first: true
+
+"2026A&A...714A.463G":
+  title: "The quasi-star model for little red dots: Potential and challenges"
+  topics: []
 
 "2026arXiv260910803G":
   title: "The THRILS Factor: Investigating the properties of Little Red Dots (LRDs) at 3&lt;z&lt;6 with JWST/NIRSpec"
